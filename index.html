@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlinkBreak: Product Planning and Pricing Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>BlinkBreak</h1>
+  <p>A small desk light that reminds you to rest your eyes during long screen sessions. Plan it from idea to market.</p>
+  <nav><a href="#ideas">Ideas</a><a href="#score">Scorecard</a><a href="#stages">Stages</a><a href="#price">Pricing</a><a href="#factors">Factors</a><a href="#even">Break-even</a><a href="#dist">Distribution</a><a href="#summary">Summary</a></nav>
+</header>
+<main>
+<section id="ideas"><h2>Idea board</h2>
+  <form id="ideaForm"><input id="iName" placeholder="Idea name" aria-label="Idea name" required><input id="iDesc" placeholder="Short description" aria-label="Short description"><button id="iBtn">Add idea</button></form>
+  <ul id="ideaList"></ul>
+</section>
+<section id="score"><h2>Weighted scorecard</h2>
+  <p>Set each weight, then score every idea from 1 (poor) to 10 (excellent). For cost, 10 means cheapest to make.</p>
+  <div id="weights" class="grid"></div><div class="scroll"><table id="scores"></table></div>
+</section>
+<section id="stages"><h2>Stage tracker</h2><p>Tick a stage when it is complete and note what you did.</p><ol id="stageList"></ol></section>
+<section id="price"><h2>Pricing calculator</h2>
+  <div class="grid">
+    <label>Variable cost per unit (Rs)<input type="number" min="0" data-k="vc"></label>
+    <label>Markup on cost (%)<input type="number" min="0" data-k="markup"></label>
+    <label>Competitor name<input data-k="compName"></label>
+    <label>Competitor price (Rs)<input type="number" min="0" data-k="compPrice"></label>
+  </div><p id="priceOut" class="result"></p>
+</section>
+<section id="factors"><h2>Pricing factors</h2><p>Tick each factor you have considered.</p><div id="factorList" class="cols"></div></section>
+<section id="even"><h2>Break-even chart</h2>
+  <div class="grid"><label>Fixed costs (Rs)<input type="number" min="0" data-k="fixed"></label><label>Expected units sold<input type="number" min="0" data-k="units"></label></div>
+  <p id="evenOut" class="result"></p><div id="chart"></div>
+</section>
+<section id="dist"><h2>Distribution</h2><div id="distList" class="cols"></div>
+  <label>Why this choice?<textarea data-k="distWhy" rows="3"></textarea></label>
+</section>
+<section id="summary"><h2>One-page summary</h2><div id="sum"></div>
+  <p class="actions"><button id="printBtn">Print summary</button><button id="exportBtn">Export JSON</button><button id="resetBtn" class="plain">Reset to sample data</button></p>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
