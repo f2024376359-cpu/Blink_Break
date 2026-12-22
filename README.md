@@ -3,8 +3,7 @@
 Innovation & Entrepreneurship, Assignment 2
 Name: Fatima | Student ID: F2024376267
 
-**Live link:** (paste after deploying)
-
+**Live link:** t https://f2024376359-cpu.github.io/Blink_Break/
 ## The product
 BlinkBreak is a camera-free desk light that reminds students and freelancers to take regular eye breaks. It is a concept, not a medical device, and has not been tested.
 
